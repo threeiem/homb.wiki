@@ -4,4 +4,4 @@ The Homb Wiki is the Homb project's main documentation/wiki. It does have some i
 
 # Usage
 
-* Bash 
+* [[bash]]
