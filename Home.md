@@ -2,8 +2,14 @@
 
 Homb project is a collection of "bash" helpers for applications you often run in a terminal. It is not a complete collection and is intended for quickly setting up some basic necessities that can be extended later.
 
-1. [[Organization and Basics]]
-2. [[Collections]]
-2.1 [[bash]]
-3. [[Custom Homb]]
+* [Organization and Basics](https://github.com/threeiem/homb/wiki/01:-Organization-and-Basics)
+* Collections
+* * [[bash]]
+* * [[fresh]]
+* * [[git]]
+* * [[tmux]]
+* * [[ssh]]
+* * [[svn]]
+* * [[drush]]
+* [[Custom Homb]]
 
