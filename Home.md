@@ -1,7 +1,7 @@
-# Homb Wiki Wiki
+# Home Sweet Homb
 
-The Homb Wiki is the Homb project's main documentation/wiki. It does have some information for Fresh, but refer to [Fresh](http://freshshell.com/) for more complete documentation. 
+Homb project is a collection of "bash" helpers for applications you often run in a terminal. It is not a complete collection, but is intended for quickly setting up some basic necessities for you home directory.
 
-# Usage
+* [[Custom Homb]]
 
 * [[bash]]
